@@ -2,7 +2,7 @@
 # Artifactor.sh v1.5.3 - CEH v13/CHFI v11 for Kali/Remote PCs
 # GitHub: git@github.com:dhsc2025-maker/dhsc-artifactor.git
 # What: Scans, pcaps for IoT/OT, syncs to S3/OneDrive/$GLOBAL_SHARE, runs locally or remote.
-# Changes: Kali-compatible (no termux-toast), tshark/tcpdump, SSH support.
+# Changes: Kali-compatible, tshark/tcpdump, SSH support.
 # Accessibility: WCAG dashboard (1.5rem, ARIA), big echo outputs.
 
 cd ~  # Home directory
